@@ -1,0 +1,106 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TecniConnect</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>TecniConnect</h1>
+        <p>Encuentra técnicos confiables para cualquier trabajo.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#beneficios">Beneficios</a></li>
+            <li><a href="#reservacion">Solicitar Servicio</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section id="inicio">
+            <h2>¿Quiénes somos?</h2>
+            <p>
+                Somos una plataforma que facilita el contacto entre clientes y técnicos
+                especializados. Nuestro objetivo es ofrecer seguridad, confianza y rapidez
+                al momento de contratar servicios.
+            </p>
+        </section>
+
+        <section id="servicios">
+            <h2>Servicios Disponibles</h2>
+
+            <article>
+                <h3>Electricistas</h3>
+                <p>Instalaciones, reparaciones y mantenimiento eléctrico.</p>
+            </article>
+
+            <article>
+                <h3>Plomeros</h3>
+                <p>Reparación de fugas, tuberías y sistemas hidráulicos.</p>
+            </article>
+
+            <article>
+                <h3>Técnicos Generales</h3>
+                <p>Mantenimiento y reparaciones para el hogar y oficina.</p>
+            </article>
+        </section>
+
+        <section id="beneficios">
+            <h2>¿Por qué elegirnos?</h2>
+
+            <ul>
+                <li>Técnicos verificados.</li>
+                <li>Sistema de reseñas y calificaciones.</li>
+                <li>Cotizaciones rápidas.</li>
+                <li>Atención segura y confiable.</li>
+            </ul>
+        </section>
+
+        <section id="reservacion">
+            <h2>Solicitar Servicio</h2>
+
+            <form id="formulario">
+
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre">
+
+                <label for="contacto">Contacto:</label>
+                <input type="tel" id="contacto">
+
+                <label for="fecha">Fecha deseada:</label>
+                <input type="date" id="fecha">
+
+                <label for="personas">Número de personas:</label>
+                <input type="number" id="personas">
+
+                <label for="comentarios">Descripción del trabajo:</label>
+                <textarea id="comentarios" rows="5"></textarea>
+
+                <button type="submit">Enviar Solicitud</button>
+
+            </form>
+
+            <div id="mensaje"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 TecniConnect - Ambiente Web Cliente/Servidor</p>
+    </footer>
+
+    <script src="Script.js"></script>
+
+</body>
+
+</html>
